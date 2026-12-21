@@ -3,7 +3,7 @@
 Reads your Amber Isle save and the local game files, then writes the equipped player character as a skinned glTF complete with clothing and accessories. This file can be further processed into an fbx file by the second script, ready to import into Unity for use as a VRChat avatar.
 
 # This is vibe coded. You have been warned.
-## It has not been tested with every possible game character, and may or may not work with yours. If it doesn't work for you, feel free to post an issue and provide your save file for debugging.
+## It was made for personal use and has not been tested with every possible game character, and may or may not work with yours. If it doesn't work for you, feel free to post an issue and provide your save file for debugging.
 ## Now, onto the AI generated readme.
 
 The game does not store blendshapes. Facial phonemes are bone animations, and the exporter bakes them into VRChat viseme blendshapes (`vrc.v_aa`, `vrc.v_e`, `vrc.v_ih`, `vrc.v_oh`, `vrc.v_ou`, `vrc.v_pp`, plus a rest pose `vrc.v_sil`). The tongue follows the jaw. The game has no separate clips for `vrc.v_ff`, `vrc.v_th`, `vrc.v_dd`, `vrc.v_kk`, `vrc.v_ch`, `vrc.v_ss`, `vrc.v_nn`, or `vrc.v_rr`, so those shapes are filled from the authored mouth poses. The mood poses are baked as `mood_*` shapes on every mesh those poses move. The yawn clip is baked as `yawn`, and `mouth_open` is a jaw-only open. `blink_left` and `blink_right` close each eye. Idle, walk, run, and a few emotes are included as clips. Body colours, the selected pattern, and decals are baked into textures.
