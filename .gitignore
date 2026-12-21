@@ -1,0 +1,22 @@
+# Local game install and save. These are symlinks or copies of files you own.
+GameData
+GameData/
+SaveData
+SaveData/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Exporter caches
+cache/
+anim_index.json
+
+# Generated avatars and extracted textures. These come from the game files.
+out/
+
+# Local debug leftovers
+*.log
+.DS_Store
